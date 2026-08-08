@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Result - RSTTC</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.svg" alt="RSTTC" class="logo">
+        <div class="site-title">RSTTC</div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="result.html">Result</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Check Result</h1>
+    <form id="result-form" class="simple-form">
+      <label for="roll">Roll / Registration No</label>
+      <input id="roll" name="roll" required>
+      <button class="btn" type="submit">Check</button>
+    </form>
+    <p class="muted">Demo: This form does not connect to a database in v1.0.</p>
+  </main>
+  <footer>
+    <div class="container">© Rangpur Special Teacher Training College</div>
+  </footer>
+  <script>
+    document.getElementById('result-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Result lookup is a demo. Replace with backend later.');
+    });
+  </script>
+</body>
+</html>

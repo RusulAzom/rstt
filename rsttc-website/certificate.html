@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Certificate Verification - RSTTC</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.svg" alt="RSTTC logo" class="logo">
+        <div class="site-title">RSTTC</div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="certificate.html">Certificate</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Certificate Verification</h1>
+    <form id="cert-form" class="simple-form">
+      <label for="cert">Certificate Number</label>
+      <input id="cert" name="cert" required>
+      <button class="btn" type="submit">Verify</button>
+    </form>
+    <p class="muted">Demo: No backend connected in v1.0.</p>
+  </main>
+  <footer>
+    <div class="container">© Rangpur Special Teacher Training College</div>
+  </footer>
+  <script>
+    document.getElementById('cert-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Certificate verification demo. Implement backend to verify.');
+    });
+  </script>
+</body>
+</html>
